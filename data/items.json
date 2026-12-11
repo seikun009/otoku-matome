@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-11T12:06:13.186614+09:00",
-  "count": 5,
+  "generated_at": "2026-12-11T20:27:04.199754+09:00",
+  "count": 4,
   "items": [
+    {
+      "title": "ファミマ初の『Minecraft』キャンペーン実施！ 「集めて楽しい！ファミマのマインクラフト」を12月15日（火）開催 ツリーに飾れるオーナメントやみんなで楽しめるシールなど、限定グッズがもらえる！｜ニュースリリース",
+      "raw_title": "ファミマ初の『Minecraft』キャンペーン実施！ 「集めて楽しい！ファミマのマインクラフト」を12月15日（火）開催 ツリーに飾れるオーナメントやみんなで楽しめるシールなど、限定グッズがもらえる！｜ニュースリリース - ファミリーマート",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HVkpNYXJ0NlVXMURaZEdDcUlGVDY4dXdSTFRCeWlNM3BDZ2VpRTU1QTNSallINmFVbF82TFctSkw5a2cwZXFJdUJMOGhNZmg5OWstamYtZExYczNvT0dvQXo1SXlPS18yWTdCRzg2NlNsdXIwaVZR?oc=5",
+      "source": "ファミリーマート",
+      "published": "2026-12-11T11:43:36+09:00",
+      "query": "ファミリーマート 期間限定 キャンペーン",
+      "bucket": "limited"
+    },
     {
       "title": "クリスマス・お正月に！楽天スーパーセール12月で買うべきアイテム50選",
       "raw_title": "クリスマス・お正月に！楽天スーパーセール12月で買うべきアイテム50選 - Goal.com",
@@ -9,15 +18,6 @@
       "source": "Goal.com",
       "published": "2026-12-10T17:31:15+09:00",
       "query": "スーパー 特売 無料 プレゼント",
-      "bucket": "limited"
-    },
-    {
-      "title": "Amazonの次のセールはいつ？初売り2027は1月3日（日）から5日間の見込み｜年末年始のセール予定 | flick!",
-      "raw_title": "Amazonの次のセールはいつ？初売り2027は1月3日（日）から5日間の見込み｜年末年始のセール予定 | flick! - FUNQ",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyb2FzN3hhbmpROFFZVndxbEYxSU51dno4RG16MHBqQVFLMEJnV2ZxR1IxdnhPSnEzQTVnS2pPYXA0UkVVR015TVFFa3dYd3hBNC02TA?oc=5",
-      "source": "FUNQ",
-      "published": "2026-12-09T17:00:00+09:00",
-      "query": "Amazon セール 期間限定",
       "bucket": "limited"
     },
     {
@@ -30,21 +30,12 @@
       "bucket": "limited"
     },
     {
-      "title": "ホット飲料購入で次回使える50円引レシートクーポンもらえる！｜ローソン公式サイト",
-      "raw_title": "ホット飲料購入で次回使える50円引レシートクーポンもらえる！｜ローソン公式サイト - LAWSON",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YUkgzUno1MU9ZN1dhOWNQRzdudVlwakU3eHB6aUI4VG5hVmhFZjRkMDZKcEREUE1ySHc0b002ZFItOTMtY3BDeFR3WUR5OTJXMzd2S0VjS1ZRaFN6bk91eTdCNzRiVHZRYXNZ?oc=5",
-      "source": "LAWSON",
-      "published": "2026-12-08T17:00:00+09:00",
-      "query": "ローソン 無料 クーポン",
-      "bucket": "free"
-    },
-    {
-      "title": "2026年の最新「Amazon スマイルセール」スタート！5月27日から6月2日までの約1週間【注目商品12選】",
-      "raw_title": "2026年の最新「Amazon スマイルセール」スタート！5月27日から6月2日までの約1週間【注目商品12選】 - ウォーカープラス",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LbUlwUjQ0SEFDQkIxZmYwNU5KQkRteDMxTE9sOXRZVDhyaEtPTlQ5Ukl6OFJWQVYxenRrYnJMOEtUakxzdFpRSDFYbXhlT2cwZWxuVzBn0gFbQVVfeXFMTTJOTG5lZVhDOXlzME1PbldzY05TYktCbloyYUh4ei1xUUJscmFSVmRJZ2ZiTUdlNFJMbGlWbWk0c3ZfSlZQMDI0SGxWcTFfeUpGS0dmMG0tcHNtcw?oc=5",
-      "source": "ウォーカープラス",
-      "published": "2026-12-08T17:00:00+09:00",
-      "query": "Amazon セール 期間限定",
+      "title": "【2026年12月最新】三井住友カードのキャンペーンを紹介！新規入会でもらえる特典は？",
+      "raw_title": "【2026年12月最新】三井住友カードのキャンペーンを紹介！新規入会でもらえる特典は？ - マイベスト",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Jc0lJWTM5M3M5Z2d2TWxEU0owVjY5aUstUW0tX05GdU1WdVZnSm40Qk5HWVMwSVN0UWdUdjJnNFFqQWZLbEJVVw?oc=5",
+      "source": "マイベスト",
+      "published": "2026-12-09T00:00:00+09:00",
+      "query": "コンビニ ポイント還元 キャンペーン",
       "bucket": "limited"
     }
   ]
