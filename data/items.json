@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T18:54:19.710675+09:00",
+  "generated_at": "2026-12-15T16:24:55.740210+09:00",
   "count": 4,
   "items": [
     {
@@ -7,9 +7,18 @@
       "raw_title": "12月16日(水)スタート♪毎日1万名様に抽選で「対象のローソンオリジナル菓子」無料券をプレゼント！｜ローソン公式サイト - LAWSON",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNzhnZlh3MlpSWXU1ZkZBWGFRNEZaaGpyWkE3dDVXQ3Vockg5Z2xQUWVPZmhSc0lzd2xLVjZCMjlzOVowS0xLTlFwN0RILV9wR0pJakl0b0tyc2RnVGFsTE52Z3AxY3F4Z0pB?oc=5",
       "source": "LAWSON",
-      "published": "2026-12-14T16:49:43+09:00",
+      "published": "2026-12-15T15:18:44+09:00",
       "query": "ローソン 無料 クーポン",
       "bucket": "free"
+    },
+    {
+      "title": "初！ファミマ×「マイクラ」キャンペーンが12月15日開幕！オーナメントやシールなど限定グッズがもらえる（ウォーカープラス）",
+      "raw_title": "初！ファミマ×「マイクラ」キャンペーンが12月15日開幕！オーナメントやシールなど限定グッズがもらえる（ウォーカープラス） - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ea3BPZnlGal9YX3ZVNUVBWEthbDVSXzFwOENRd2hEazc1RnBjZHBfOFppemJpUGdXdWh6LUdNZ0pkVHBDUDRvQzVtQUNTeXZCZVcyM3VYR0RHSjAwdDVmM2ROV0I4Rk8wQmlVV1pIMGZ0ZXRsSmxlcFNDbE1mVFE?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-14T15:30:00+09:00",
+      "query": "ファミリーマート 期間限定 キャンペーン",
+      "bucket": "limited"
     },
     {
       "title": "AGM、Amazon年末セールを開催！スマートウォッチ2モデルが12月21日まで期間限定特別価格に",
@@ -21,22 +30,13 @@
       "bucket": "limited"
     },
     {
-      "title": "【最大60％OFF】JESIMAIK公式ストアで「年末大感謝SALE」開催！今年の走り納めも、最後の洗車も。",
-      "raw_title": "【最大60％OFF】JESIMAIK公式ストアで「年末大感謝SALE」開催！今年の走り納めも、最後の洗車も。 - au Webポータル",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01OVpGdGxHXzNlMll3Q1NQQXpCSDBvUHpiOENFQkdxM3hyYWM1SkxyOUlqYm5JeWFpQjE0bWFBdjZwVTVIOTFKTWdYakh5TGNha0JMLUZXNzJmaWZKTnhaNzE5NE9EUzAzV3ZUSzln?oc=5",
-      "source": "au Webポータル",
-      "published": "2026-12-12T13:34:21+09:00",
-      "query": "スーパー 特売 無料 プレゼント",
+      "title": "1個買うと1個もらえる！おトクなレシートクーポン 12月16日(水)から12月22日(火)まで",
+      "raw_title": "1個買うと1個もらえる！おトクなレシートクーポン 12月16日(水)から12月22日(火)まで - ローソンストア100",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxaFZDcmNYOFlDUWVYRzQyLWtRSHB5c3FjdFE5Q3VPRTFoV2hBaElQN1h5WjhwLUVRME1WMmNIejFhNnVMSkViNVM4b2puakdnLVZkZVpTR19MTy1oVUtLNGtvSWtBZk81ejJBN2xkeWRUam9WUExpM1BB?oc=5",
+      "source": "ローソンストア100",
+      "published": "2026-12-13T17:09:34+09:00",
+      "query": "ローソン 無料 クーポン",
       "bucket": "limited"
-    },
-    {
-      "title": "41％OFFの22,900円！タブレット『TECLAST T60Mini』がAmazonで期間限定セール",
-      "raw_title": "41％OFFの22,900円！タブレット『TECLAST T60Mini』がAmazonで期間限定セール - TikGadget",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vb3BGczFvbDRjbHYzWnVlMmNtSFdJWUtzSG5vR1BQUmRoVjN5SkgtZ2NNN1hvU2VLUVQyQXIwRGRLWEYyQ3B0YVIxbHRJSF9sczUzQmVlX3lKSnQwVVc1SFlIOA?oc=5",
-      "source": "TikGadget",
-      "published": "2026-12-12T09:30:50+09:00",
-      "query": "Amazon セール 期間限定",
-      "bucket": "free"
     }
   ]
 }
