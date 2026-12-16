@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:40:31.753395+09:00",
+  "generated_at": "2026-12-16T18:43:43.112525+09:00",
   "count": 6,
   "items": [
     {
@@ -7,9 +7,18 @@
       "raw_title": "12月16日(水)スタート♪毎日1万名様に抽選で「対象のローソンオリジナル菓子」無料券をプレゼント！｜ローソン公式サイト - LAWSON",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUNzhnZlh3MlpSWXU1ZkZBWGFRNEZaaGpyWkE3dDVXQ3Vockg5Z2xQUWVPZmhSc0lzd2xLVjZCMjlzOVowS0xLTlFwN0RILV9wR0pJakl0b0tyc2RnVGFsTE52Z3AxY3F4Z0pB?oc=5",
       "source": "LAWSON",
-      "published": "2026-12-16T12:27:51+09:00",
+      "published": "2026-12-16T18:41:05+09:00",
       "query": "ローソン 無料 クーポン",
       "bucket": "free"
+    },
+    {
+      "title": "2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売",
+      "raw_title": "2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売 - STRAIGHT PRESS",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UZjhKcm9yVzhNdUJmTTFtQnFiZDJOWDVMd2xYN0xIUkZTR0RuMENvZkFTR1lTR2tuX0MtRktXb2tZa0RUY3pVMzlzTFFqYnRwSG5TSUpKUDNOMHFmOEE4cmMtS1M2elRlT2xIVU1scko0MVR6N0E?oc=5",
+      "source": "STRAIGHT PRESS",
+      "published": "2026-12-16T16:14:28+09:00",
+      "query": "Amazon セール 期間限定",
+      "bucket": "limited"
     },
     {
       "title": "【ローソン最新お得】「エッセル スーパーカップ」や「たたかうマヌカハニー」の無料券が登場！弁当・麺類63円引きクーポンなど12月15日開始のキャンペーンまとめ（東京バーゲンマニア）",
@@ -45,15 +54,6 @@
       "source": "Yahoo!ニュース",
       "published": "2026-12-14T15:30:00+09:00",
       "query": "ファミリーマート 期間限定 キャンペーン",
-      "bucket": "limited"
-    },
-    {
-      "title": "1個買うと1個もらえる！おトクなレシートクーポン 12月16日(水)から12月22日(火)まで",
-      "raw_title": "1個買うと1個もらえる！おトクなレシートクーポン 12月16日(水)から12月22日(火)まで - ローソンストア100",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhSXcxWk83ZnZydzJsT2ZZZERDNWRWRjVPUnNuN3pwOU9PMlBzakZEajJVcy1kR0VLSklKZTloa2tyUE9Dbll3TnFqYUlWcW1COU92SjlSZGxqQk1RbGFZYnZ3emNmWHdoNEp5OE8wZEI0eFk3SnU5dW1XSFdodw?oc=5",
-      "source": "ローソンストア100",
-      "published": "2026-12-13T17:09:34+09:00",
-      "query": "ローソン 無料 クーポン",
       "bucket": "limited"
     }
   ]
