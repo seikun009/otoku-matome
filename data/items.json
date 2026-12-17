@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-17T11:06:48.429284+09:00",
+  "generated_at": "2026-12-18T01:20:01.032091+09:00",
   "count": 7,
   "items": [
+    {
+      "title": "Amazon「クリスマスSale」2026年12月17日（木）9時開始",
+      "raw_title": "Amazon「クリスマスSale」2026年12月17日（木）9時開始 - Jetstream",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KUHlHWXFOSXo3eHZVVUFyc2Y5SUV2SjlYamVIdVlvVkhiV2VOaEVZM1hpcklGeFhGSmVyMFpfRHUzZl9NM1dBRWRrTE1QRU5JenlvaXBwOXNqR0pDX0NPTTJhU2Vwc1pyMUg2ME1kVG9GaFZLekdF?oc=5",
+      "source": "Jetstream",
+      "published": "2026-12-17T13:12:58+09:00",
+      "query": "Amazon セール 期間限定",
+      "bucket": "limited"
+    },
+    {
+      "title": "「Amazonクリスマスセール」スタート。ファッション、おもちゃなどプレゼント用品がお買い得に",
+      "raw_title": "「Amazonクリスマスセール」スタート。ファッション、おもちゃなどプレゼント用品がお買い得に - PHILE WEB",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCcjRmR0VkUmoyUjFVYk5JMjdhLS1odkxQM1d4anp0UkttZWtTSDY2dVhVUnJsTE5iVGpnSzdmUV9ELTB1Q1lEdUJDN0VtMlc3ek9DWUw3a3o3VTlFd1ZiWExNMjFaUQ?oc=5",
+      "source": "PHILE WEB",
+      "published": "2026-12-17T10:53:34+09:00",
+      "query": "Amazon セール 期間限定",
+      "bucket": "free"
+    },
     {
       "title": "2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売",
       "raw_title": "2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売 - Infoseek",
@@ -45,24 +63,6 @@
       "source": "LAWSON",
       "published": "2026-12-15T10:24:01+09:00",
       "query": "ローソン 無料 クーポン",
-      "bucket": "limited"
-    },
-    {
-      "title": "【2026年12月最新】ファミペイのキャンペーンまとめ！新規登録でお得な特典がもらえる！",
-      "raw_title": "【2026年12月最新】ファミペイのキャンペーンまとめ！新規登録でお得な特典がもらえる！ - マイベスト",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02YXBoVUVJS3VVSm9YcDBkcjlzSFZ0VTh6U1Rvdm1oMDl6aDhZQ1M1NkR1Rkplb1kwaGJvS3haamp3alJEd1dFUA?oc=5",
-      "source": "マイベスト",
-      "published": "2026-12-15T00:00:00+09:00",
-      "query": "ファミリーマート 期間限定 キャンペーン",
-      "bucket": "limited"
-    },
-    {
-      "title": "初！ファミマ×「マイクラ」キャンペーンが12月15日開幕！オーナメントやシールなど限定グッズがもらえる（ウォーカープラス）",
-      "raw_title": "初！ファミマ×「マイクラ」キャンペーンが12月15日開幕！オーナメントやシールなど限定グッズがもらえる（ウォーカープラス） - Yahoo!ニュース",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ea3BPZnlGal9YX3ZVNUVBWEthbDVSXzFwOENRd2hEazc1RnBjZHBfOFppemJpUGdXdWh6LUdNZ0pkVHBDUDRvQzVtQUNTeXZCZVcyM3VYR0RHSjAwdDVmM2ROV0I4Rk8wQmlVV1pIMGZ0ZXRsSmxlcFNDbE1mVFE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-14T15:30:00+09:00",
-      "query": "ファミリーマート 期間限定 キャンペーン",
       "bucket": "limited"
     }
   ]
