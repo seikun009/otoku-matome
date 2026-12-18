@@ -1,13 +1,31 @@
 {
-  "generated_at": "2026-12-18T01:20:01.032091+09:00",
-  "count": 7,
+  "generated_at": "2026-12-18T10:17:40.273262+09:00",
+  "count": 9,
   "items": [
+    {
+      "title": "Amazonの次のセールはいつ？クリスマスSaleは12月23日まで開催中｜初売り2027は1月3日からの見込み | flick!",
+      "raw_title": "Amazonの次のセールはいつ？クリスマスSaleは12月23日まで開催中｜初売り2027は1月3日からの見込み | flick! - FUNQ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAyb2FzN3hhbmpROFFZVndxbEYxSU51dno4RG16MHBqQVFLMEJnV2ZxR1IxdnhPSnEzQTVnS2pPYXA0UkVVR015TVFFa3dYd3hBNC02TA?oc=5",
+      "source": "FUNQ",
+      "published": "2026-12-18T03:44:51+09:00",
+      "query": "Amazon セール 期間限定",
+      "bucket": "limited"
+    },
     {
       "title": "Amazon「クリスマスSale」2026年12月17日（木）9時開始",
       "raw_title": "Amazon「クリスマスSale」2026年12月17日（木）9時開始 - Jetstream",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KUHlHWXFOSXo3eHZVVUFyc2Y5SUV2SjlYamVIdVlvVkhiV2VOaEVZM1hpcklGeFhGSmVyMFpfRHUzZl9NM1dBRWRrTE1QRU5JenlvaXBwOXNqR0pDX0NPTTJhU2Vwc1pyMUg2ME1kVG9GaFZLekdF?oc=5",
       "source": "Jetstream",
       "published": "2026-12-17T13:12:58+09:00",
+      "query": "Amazon セール 期間限定",
+      "bucket": "limited"
+    },
+    {
+      "title": "2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売",
+      "raw_title": "2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売 - 千葉テレビ放送株式会社",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmMjdkejlGc3hLN0x3aG9YOTJHN3d2bXc3bTJJMWRNSHNYd0RyLTRpeXVqSTRObWpkVTBIYzRFM0hFSGZTMmxHWlJnOEE0dnFGVTNUV01ueDNtblVuWV84?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "published": "2026-12-17T11:04:33+09:00",
       "query": "Amazon セール 期間限定",
       "bucket": "limited"
     },
@@ -19,15 +37,6 @@
       "published": "2026-12-17T10:53:34+09:00",
       "query": "Amazon セール 期間限定",
       "bucket": "free"
-    },
-    {
-      "title": "2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売",
-      "raw_title": "2ndfocus取扱いブランド商品が「Amazonクリスマスセール2026」にて期間限定価格で販売 - Infoseek",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52RWRWdUY2ZmhHZ0ZvREZXdDZodjdXVzdkUjJCM2tudDZCWHRsb19GSElab3loeU5RSmtaZ3lZUDBHWnJfbTdhNXdOQUhtQ2diaGMtTE1yeUdaSDU5cTJiS0RUNjNESjhaZnFXajhPUkxfdw?oc=5",
-      "source": "Infoseek",
-      "published": "2026-12-16T15:15:24+09:00",
-      "query": "Amazon セール 期間限定",
-      "bucket": "limited"
     },
     {
       "title": "【ローソン最新お得】「エッセル スーパーカップ」や「たたかうマヌカハニー」の無料券が登場！弁当・麺類63円引きクーポンなど12月15日開始のキャンペーンまとめ（東京バーゲンマニア）",
@@ -46,6 +55,15 @@
       "published": "2026-12-15T17:00:00+09:00",
       "query": "ローソン 無料 クーポン",
       "bucket": "free"
+    },
+    {
+      "title": "ポイント還元率が高いクレジットカード16選｜3％以上の高還元クレカも比較",
+      "raw_title": "ポイント還元率が高いクレジットカード16選｜3％以上の高還元クレカも比較 - 株探",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PX19ZNFd4UUhWRHFXT1VZSHVqQm91dlVha2h2clJSZFZiWDl0VnJITGJ3SmV1OGl1MGo0eVViZk5WSEVXS0NNb0xYeEUxN2RQ?oc=5",
+      "source": "株探",
+      "published": "2026-12-15T17:00:00+09:00",
+      "query": "楽天市場 ポイント還元 期間限定",
+      "bucket": "point"
     },
     {
       "title": "楽天ポイントの貯め方14選【2026年】無料の5つと、上限・有効期限で決まる順番",
