@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-19T10:04:09.985340+09:00",
-  "count": 7,
+  "generated_at": "2026-12-20T00:23:54.642925+09:00",
+  "count": 9,
   "items": [
+    {
+      "title": "【Amazonクリスマスセール】ポケモンGO(R)対応・挿すだけオートキャッチ「Pocket Hunter」が今年最後の特別価格｜歩きスマホゼロで座ったままポケ活、冬のお出かけも快適に",
+      "raw_title": "【Amazonクリスマスセール】ポケモンGO(R)対応・挿すだけオートキャッチ「Pocket Hunter」が今年最後の特別価格｜歩きスマホゼロで座ったままポケ活、冬のお出かけも快適に - RBB TODAY",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UMmJhWGEydnFmdkFDT3RMMkllRG0xMkRpWi00d2V3ZWRGZ1lXMlkwSjVybTN5THRIOE1WOWp4UVhWM2owU1BUTkZJMFNFT0VYeGI5WW1JM1JBWXRkekJoQ1l4Vmw0ZEVnRmo0cUlPei04R1BSLXFlUg?oc=5",
+      "source": "RBB TODAY",
+      "published": "2026-12-19T16:16:37+09:00",
+      "query": "Amazon セール 期間限定",
+      "bucket": "limited"
+    },
     {
       "title": "【Amazonクリスマスセール】\"いつものアケコン\"がPS5でそのまま使える超低遅延コンバーター「Brook",
       "raw_title": "【Amazonクリスマスセール】\"いつものアケコン\"がPS5でそのまま使える超低遅延コンバーター「Brook - ニコニコニュース",
@@ -26,6 +35,15 @@
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GTWliNHhWRnk2VHcxd1lmcDJaZFN2TDlFN3puTXZ4bTVtX0ZSb1lPLTl0R3NfcGNRQXRTUUEyV0Y1c0ZsdVdhNg?oc=5",
       "source": "マイベスト",
       "published": "2026-12-18T00:00:00+09:00",
+      "query": "楽天市場 ポイント還元 期間限定",
+      "bucket": "point"
+    },
+    {
+      "title": "楽天カードのポイント還元率はどれくらい？高還元にする方法やお得なキャンペーンを紹介",
+      "raw_title": "楽天カードのポイント還元率はどれくらい？高還元にする方法やお得なキャンペーンを紹介 - ペイメントナビ",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQWmpZNFBYU0xfOXlsYjYzeHc2aFJ2MHJ6MGZtSFl5SkxQRmdqbGlfb1NIVnp0WURXeE8za0hpVmk5aUJZdEVTM2tFVUthWDNpMUFxeGt1T2h1b1hONXljc1NXMk9sZw?oc=5",
+      "source": "ペイメントナビ",
+      "published": "2026-12-17T17:00:00+09:00",
       "query": "楽天市場 ポイント還元 期間限定",
       "bucket": "point"
     },
