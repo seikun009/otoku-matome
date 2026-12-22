@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-22T04:42:25.235978+09:00",
-  "count": 5,
+  "generated_at": "2026-12-22T12:09:09.059926+09:00",
+  "count": 7,
   "items": [
+    {
+      "title": "ローソンストア100の福袋、たまご・食パンの無料引換券など1,500円相当のクーポン入り",
+      "raw_title": "ローソンストア100の福袋、たまご・食パンの無料引換券など1,500円相当のクーポン入り - いこーよニュース",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YTzJ5Tm9BRWNXaXJ6TmhUSEluMTZNZmdDdkFHaWxEVm9BWDNSWVJ4bjItak80OXhOODJxbVhjam9nWklJeXBvVkxrN21aQk9QTmtBZnZLdkN6WUU?oc=5",
+      "source": "いこーよニュース",
+      "published": "2026-12-22T09:22:48+09:00",
+      "query": "ローソン 無料 クーポン",
+      "bucket": "free"
+    },
     {
       "title": "【福袋】ローソンストア100 菓子＋カップ麺＋1500円相当クーポンが付いて“1620円”",
       "raw_title": "【福袋】ローソンストア100 菓子＋カップ麺＋1500円相当クーポンが付いて“1620円” - オトナンサー",
@@ -10,6 +19,15 @@
       "published": "2026-12-21T15:03:05+09:00",
       "query": "ローソン 無料 クーポン",
       "bucket": "free"
+    },
+    {
+      "title": "2ndfocus取扱いブランド商品が「Amazon スマイルSALE」にて期間限定価格で販売",
+      "raw_title": "2ndfocus取扱いブランド商品が「Amazon スマイルSALE」にて期間限定価格で販売 - 朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ha0Vtdl9jaTdoY00yYUNQblRXbFVSTExpZ3ZmenMzQjd5VVJRaThfOUduSVJnbEJaZWgzdnJIOUtfaVJPa055U1ZCTkQyNHhTVnhDOWZ0X3dhNXM?oc=5",
+      "source": "朝日新聞",
+      "published": "2026-12-21T13:09:58+09:00",
+      "query": "Amazon セール 期間限定",
+      "bucket": "limited"
     },
     {
       "title": "ローソンストア100「1月の生活応援」 2027年1月1日（金）からたまご・食パンなどの無料引換券を含む1,500円相当のクーポン入り福袋販売 果物の特別価格や、おでん・鍋のまとめ買い企画も実施",
