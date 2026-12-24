@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:04:40.750547+09:00",
+  "generated_at": "2026-12-24T11:18:57.080404+09:00",
   "count": 13,
   "items": [
     {
@@ -21,13 +21,22 @@
       "bucket": "point"
     },
     {
-      "title": "お買い物金額 \"全額タダ\"の大チャンス！ファミペイ史上最大のキャンペーンがスタート『45周年ファミペイ大感謝祭』11日間限定で開催 11月1日（日）から111万円相当のファミリーマート商品があたる！？",
-      "raw_title": "お買い物金額 \"全額タダ\"の大チャンス！ファミペイ史上最大のキャンペーンがスタート『45周年ファミペイ大感謝祭』11日間限定で開催 11月1日（日）から111万円相当のファミリーマート商品があたる！？ - 朝日新聞",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTXzQ0N2JKT0Z1S05MM3ItYU1fZEw4RThadW51ZmY4bzlqTktBYWdKYkVTOE01YV93QjNYX2VTWU1oQUMzeEZmS0tCNW12R3doNlZTRWxldThYdDA?oc=5",
-      "source": "朝日新聞",
-      "published": "2026-12-23T10:42:59+09:00",
-      "query": "ファミリーマート 期間限定 キャンペーン",
+      "title": "コンビニ4社でAppleギフトカード購入・チャージに10％還元 最大5000円分、マイナカード認証が必要",
+      "raw_title": "コンビニ4社でAppleギフトカード購入・チャージに10％還元 最大5000円分、マイナカード認証が必要 - Yahoo!ニュース",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oZ3dGMkdXQllxd0hEMkI2V1hrRThENzI0R3Q5aHhQaHJzVzI1VnMwX0VEZHhTLXlmTnR2NGtSaVE1UFpfc1ZlczRUVEZ5S2pfX2hoX3BhYW1kajNKenVzTk5lSVE1UjhyNEoxYzRoaVhQQ2lyOHdla3hmTUlnNms?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-23T11:49:00+09:00",
+      "query": "コンビニ ポイント還元 キャンペーン",
       "bucket": "free"
+    },
+    {
+      "title": "1個買うと1個もらえる！おトクなレシートクーポン 12月23日(水)から12月29日(火)まで",
+      "raw_title": "1個買うと1個もらえる！おトクなレシートクーポン 12月23日(水)から12月29日(火)まで - ローソンストア100",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CTmdiRUI4YlJXMHpiNVljZ0VHUGFNUkROWlB0bUpuUm9ZeW9TNlA4QUdBR0N6aGUzYXJFZ21Sb19OZUZsX2ZrVG94N1U0cGRRT3RIUENuMVM4aHlSMGl1TGJLUF92cFhPdUJCTjBZNC1RcVlIWXlCbjJB?oc=5",
+      "source": "ローソンストア100",
+      "published": "2026-12-23T09:07:23+09:00",
+      "query": "ローソン 無料 クーポン",
+      "bucket": "limited"
     },
     {
       "title": "【10%還元】コンビニ4社で「Apple Gift Card」の購入・チャージキャンペーンが開催中〜最大5,000円分、1月5日まで",
@@ -108,15 +117,6 @@
       "source": "PR TIMES",
       "published": "2026-12-21T11:40:01+09:00",
       "query": "ローソン 無料 クーポン",
-      "bucket": "free"
-    },
-    {
-      "title": "セブン-イレブンで税込700円以上決済すると1等最大全額戻ってくるPayPayジャンボ規約",
-      "raw_title": "セブン-イレブンで税込700円以上決済すると1等最大全額戻ってくるPayPayジャンボ規約 - PayPay",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VVVdxM3A2ZURtSG5uUEJEZDBJUWlJSmxIOGdZSTkwdXlWSmRjRzN4UWN4bE5JcXdNSXNKZlZRUDhIaG5EX2xiZ0plYV9LeEFUY0xDQjkyYXRuQVh5TVE?oc=5",
-      "source": "PayPay",
-      "published": "2026-12-21T10:49:41+09:00",
-      "query": "セブンイレブン キャンペーン ポイント",
       "bucket": "free"
     }
   ]
