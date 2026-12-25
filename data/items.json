@@ -1,15 +1,42 @@
 {
-  "generated_at": "2026-12-25T02:05:17.425396+09:00",
-  "count": 13,
+  "generated_at": "2026-12-25T11:15:58.923882+09:00",
+  "count": 14,
   "items": [
+    {
+      "title": "ニンテンドープリペイドカード9000円をコンビニで買うとさらに1000円分もらえるキャンペーン、なんと2年ぶりに開催へ。セブン、ファミマ、ローソンにて",
+      "raw_title": "ニンテンドープリペイドカード9000円をコンビニで買うとさらに1000円分もらえるキャンペーン、なんと2年ぶりに開催へ。セブン、ファミマ、ローソンにて - AUTOMATON",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwcENpbTRRY3JGTUdBNFY5SjlxdVFwN3h4Rlh3UDA1M1V5NW9hcHh4UlVoczYwOHAxQTk2bERzQldWSDhUcWVvMTdWQjBua2hLVzN6TmhLZVRmVHM0RzhfSUJVX0RTek9GblFnVA?oc=5",
+      "source": "AUTOMATON",
+      "published": "2026-12-25T10:40:51+09:00",
+      "query": "ファミリーマート 期間限定 キャンペーン",
+      "bucket": "free"
+    },
     {
       "title": "セブン-イレブンで税込700円以上決済すると1等最大全額戻ってくるPayPayジャンボ規約",
       "raw_title": "セブン-イレブンで税込700円以上決済すると1等最大全額戻ってくるPayPayジャンボ規約 - PayPay",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VVVdxM3A2ZURtSG5uUEJEZDBJUWlJSmxIOGdZSTkwdXlWSmRjRzN4UWN4bE5JcXdNSXNKZlZRUDhIaG5EX2xiZ0plYV9LeEFUY0xDQjkyYXRuQVh5TVE?oc=5",
       "source": "PayPay",
-      "published": "2026-12-25T00:38:14+09:00",
+      "published": "2026-12-25T09:24:14+09:00",
       "query": "セブンイレブン キャンペーン ポイント",
       "bucket": "free"
+    },
+    {
+      "title": "セブン-イレブンの金曜日、VポイントPayで最大20％還元 上乗せ10％は500ポイントまで",
+      "raw_title": "セブン-イレブンの金曜日、VポイントPayで最大20％還元 上乗せ10％は500ポイントまで - Infoseek",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsUDRTSk9jQUF4NHQwSG9wRkFPVzVweTJiMW5ZRE05ZENlR0NZNkpGaGJtQV83M2U3RkZoTzhzZlpFNnFCV0VoNlJxbnFOeEFqVG9xQzhoZkVtSkhYQ1pB?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-25T07:25:35+09:00",
+      "query": "セブンイレブン キャンペーン ポイント",
+      "bucket": "point"
+    },
+    {
+      "title": "Amazonの電子書籍読み放題『Kindle+』 年末年始セール 最初の3か月99円キャンペーン開催 1月4日まで",
+      "raw_title": "Amazonの電子書籍読み放題『Kindle+』 年末年始セール 最初の3か月99円キャンペーン開催 1月4日まで - uzurea.net",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55U0MwQVRmdms3d3Zhd3FkM2JKSFkyaV9fSnBuYmVYRU90QmZNZE4wdzJiOVFTa1I0ZzR6TGFuY1VDYVJleWZmbVg2aXRtSmNvTjJCTGViODQ1QTg0?oc=5",
+      "source": "uzurea.net",
+      "published": "2026-12-25T02:43:58+09:00",
+      "query": "Amazon セール 期間限定",
+      "bucket": "limited"
     },
     {
       "title": "【保存版】2026年Amazonセール完全攻略ガイド｜次のセールはいつ？お得な買い方＆年間スケジュールまとめ",
@@ -100,24 +127,6 @@
       "published": "2026-12-22T17:00:00+09:00",
       "query": "コンビニ ポイント還元 キャンペーン",
       "bucket": "point"
-    },
-    {
-      "title": "【2026】Amazonセール次回はいつ？年間日程まとめ",
-      "raw_title": "【2026】Amazonセール次回はいつ？年間日程まとめ - GameWith",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OemxDbnl2cExteXg3VUFGYk1IQ0RPdUk1SDV6U2dvVThTS2R4X3FERVV0MndpME8wV2hoOGlTWUE2ZDFXNGktemgtQ0U?oc=5",
-      "source": "GameWith",
-      "published": "2026-12-22T10:30:20+09:00",
-      "query": "Amazon セール 期間限定",
-      "bucket": "limited"
-    },
-    {
-      "title": "ローソンストア100の福袋、たまご・食パンの無料引換券など1,500円相当のクーポン入り",
-      "raw_title": "ローソンストア100の福袋、たまご・食パンの無料引換券など1,500円相当のクーポン入り - いこーよニュース",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YTzJ5Tm9BRWNXaXJ6TmhUSEluMTZNZmdDdkFHaWxEVm9BWDNSWVJ4bjItak80OXhOODJxbVhjam9nWklJeXBvVkxrN21aQk9QTmtBZnZLdkN6WUU?oc=5",
-      "source": "いこーよニュース",
-      "published": "2026-12-22T09:22:48+09:00",
-      "query": "ローソン 無料 クーポン",
-      "bucket": "free"
     }
   ]
 }
