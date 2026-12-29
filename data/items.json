@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:39:37.534358+09:00",
+  "generated_at": "2026-12-29T13:09:36.877499+09:00",
   "count": 15,
   "items": [
     {
@@ -32,7 +32,7 @@
     {
       "title": "「楽天市場」、2027年の「Rakuten初売り」を開催",
       "raw_title": "「楽天市場」、2027年の「Rakuten初売り」を開催 - ニコニコニュース",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42S0NEZ1d0NFVRX2RFaWU4THBaUUd3NlFfUlJENkZrWTdxT3pvemhycGpPcXdfdTBjQWRycHV0WEVYNzU1cl80ZTVMZEY1dVA4YmEtbEU2TzdzZE1Ndjd6UXJpU3lXQ3dyeXlzVTdHMW5lX0g5RFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qckREV1pTUkpvLXF2Q2xUV0dtM3pHdnNvLTU2RnlYd3hKTVVHMVc5cHh4M1o0ZXU3YXFMNjhHelNpekwtU3NmeUVObW9jdTVHX0NxS3J0UW5qOWZDcjF6NzdvWTBBT3p4cFRwS08tZ0Vya3FzMXY3ZnUxWQ?oc=5",
       "source": "ニコニコニュース",
       "published": "2026-12-28T15:00:25+09:00",
       "query": "楽天市場 ポイント還元 期間限定",
@@ -45,15 +45,6 @@
       "source": "ケータイ Watch",
       "published": "2026-12-28T11:49:06+09:00",
       "query": "ローソン 無料 クーポン",
-      "bucket": "limited"
-    },
-    {
-      "title": "楽天市場が2027年の初売り、約300店舗の福袋などを紹介",
-      "raw_title": "楽天市場が2027年の初売り、約300店舗の福袋などを紹介 - Dellows News",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jU3RYUm5ocFJkWTJjSGo3WEw2d3NhSWNCRWx1VnJYQUJ5blZLcTJ0QXZwa2xhYU9pRGIxLWEzNEluQVd4VTJz?oc=5",
-      "source": "Dellows News",
-      "published": "2026-12-28T11:30:22+09:00",
-      "query": "楽天市場 ポイント還元 期間限定",
       "bucket": "limited"
     },
     {
@@ -72,6 +63,15 @@
       "source": "PC Watch",
       "published": "2026-12-28T08:45:00+09:00",
       "query": "Amazon セール 期間限定",
+      "bucket": "limited"
+    },
+    {
+      "title": "ファミマでまた奪い合いだわ～！あと3日で終了なのが惜しい！ごはん20％増量キャンペーン",
+      "raw_title": "ファミマでまた奪い合いだわ～！あと3日で終了なのが惜しい！ごはん20％増量キャンペーン - TRILL",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQaWxVVlNzZHlkSzZlMzRRWUFncWh5UXhfc1gzc2VrMTA3cWo5LWhmODdjb2dmXzdlNFlBZWZPM3cyOHAzXzk5X1l6QU5rX3M?oc=5",
+      "source": "TRILL",
+      "published": "2026-12-28T06:35:00+09:00",
+      "query": "ファミリーマート 期間限定 キャンペーン",
       "bucket": "limited"
     },
     {
@@ -102,11 +102,11 @@
       "bucket": "free"
     },
     {
-      "title": "【Kindleで半額】『葬送のフリーレン』『名探偵コナン』『アオアシ』など小学館マンガ50％オフは本日（12/27）まで【漫画セール情報】",
-      "raw_title": "【Kindleで半額】『葬送のフリーレン』『名探偵コナン』『アオアシ』など小学館マンガ50％オフは本日（12/27）まで【漫画セール情報】 - ファミ通",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByVExweTlnMVgyTzJabFZDVHVuak5kNGw2eEMyU3R0MHJybEV6RV9IUllVX1JSZWRUQ25SV0tMdFMtWXpFZExsRzVoYjBQc0J0SkNnVzRUYw?oc=5",
-      "source": "ファミ通",
-      "published": "2026-12-27T17:00:00+09:00",
+      "title": "Amazon初売り2027が1月3日9時から！AirPods 5やiPhone 17 Pro Maxがセール対象に",
+      "raw_title": "Amazon初売り2027が1月3日9時から！AirPods 5やiPhone 17 Pro Maxがセール対象に - スマートウォッチライフ",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OV1pzQ0lmLURkRXpVUjVIM01sdHJNM3N3aVRobUQ4WmNCUEFnMFVDZmFSR29ndk1TWGNBWTUwUG9MZ3gydGZLUGZXeWxHZw?oc=5",
+      "source": "スマートウォッチライフ",
+      "published": "2026-12-27T16:02:25+09:00",
       "query": "Amazon セール 期間限定",
       "bucket": "limited"
     },
