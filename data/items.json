@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-30T02:46:16.515415+09:00",
-  "count": 11,
+  "generated_at": "2026-12-30T11:31:40.423142+09:00",
+  "count": 14,
   "items": [
+    {
+      "title": "楽天市場「Rakuten初売り」を1月1日から開催。ファッションは最大80％オフ、ポイント進呈率は最大43.5倍",
+      "raw_title": "楽天市場「Rakuten初売り」を1月1日から開催。ファッションは最大80％オフ、ポイント進呈率は最大43.5倍 - CoRRiENTE",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsdkNaaXhqQ3QxbmVmc09mRGhXUGhrSjdUaXNHREdIcGFZS0ZBTXRiYlNDdEpYNWVRUUhabUhwVkZucGQ4dTBJc3dZY3gybHA2VjhlT3BSX0lDSGZYR2dpUVpHbThLWjJ20gFuQVVfeXFMT2hCa2NmcW9URXlyeXB5aUVhNUVyT2lkd1BOQ2Jya0RNZDBuRkR5a1Vqc09MVzZ3dTBsVDlnQ21qZkFjc0tYSU9tMl84T3g0UUkwd1pTWlR1QWpxMl9tRkk1V3Q0WG5nalp6Ry10RVE?oc=5",
+      "source": "CoRRiENTE",
+      "published": "2026-12-29T07:37:11+09:00",
+      "query": "楽天市場 ポイント還元 期間限定",
+      "bucket": "point"
+    },
+    {
+      "title": "【Pontaパス公式】「ウィークリーLAWSON」配布開始！今週はローソンオリジナルPET飲料が無料",
+      "raw_title": "【Pontaパス公式】「ウィークリーLAWSON」配布開始！今週はローソンオリジナルPET飲料が無料 - au Webポータル",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oMkNON3RQVDV4YXcwVG9LcjQxMWdQTERrOVRMWHZpUzRuTUJ5cFFTbW9TNFFsVmJUcXEwcVFsVFZMSjNFbUMydHdaM2NfbDdLeGNqRVdyNHVfTmk1QUZsQ2R3X2E2Zkc1aEQ4cTJR?oc=5",
+      "source": "au Webポータル",
+      "published": "2026-12-29T07:10:06+09:00",
+      "query": "ローソン 無料 クーポン",
+      "bucket": "free"
+    },
     {
       "title": "Apple初売り2027完全攻略！買う前に知りたい還元最大化とお得な買い方 - iPhone Mania",
       "raw_title": "Apple初売り2027完全攻略！買う前に知りたい還元最大化とお得な買い方 - iPhone Mania - iPhone Mania",
@@ -36,6 +54,15 @@
       "source": "ニコニコニュース",
       "published": "2026-12-28T15:00:25+09:00",
       "query": "楽天市場 ポイント還元 期間限定",
+      "bucket": "limited"
+    },
+    {
+      "title": "Pontaパスでローソンのスイーツが割引、55円引きクーポンが毎週5枚もらえる 1月5日から",
+      "raw_title": "Pontaパスでローソンのスイーツが割引、55円引きクーポンが毎週5枚もらえる 1月5日から - ケータイ Watch",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kZGR3aE43OV9JM2ZiTmxyaDNCTXhXZ1dIOFc3NVItazlyNElOckFFMml4U1k2NWg3Yk9ZNGwzLVdtUWJjS25ZQ25zWXloUDVxdnoyc0tnVzhEY2VCU2lfOW1QY20ySUU?oc=5",
+      "source": "ケータイ Watch",
+      "published": "2026-12-28T11:49:06+09:00",
+      "query": "ローソン 無料 クーポン",
       "bucket": "limited"
     },
     {
